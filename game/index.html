@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Clockwright's Cabinet</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #050508;
+      overflow: hidden;
+      width: 100%;
+      height: 100%;
+    }
+    #cabinet {
+      display: block;
+      width: 1024px;
+      height: 640px;
+      margin: 0 auto;
+      background: #050508;
+      cursor: crosshair;
+    }
+    @media (max-width: 1024px), (max-height: 640px) {
+      #cabinet {
+        width: min(100vw, calc(100vh * 1.6));
+        height: auto;
+        aspect-ratio: 1024 / 640;
+      }
+    }
+  </style>
+</head>
+<body>
+  <canvas id="cabinet" width="1024" height="640" aria-label="The Clockwright's Cabinet spot-the-difference game"></canvas>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
